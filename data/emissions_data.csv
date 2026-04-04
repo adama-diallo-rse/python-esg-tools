@@ -1,0 +1,25 @@
+poste,scope,categorie,unite,quantite,facteur_emission_kgCO2e,annee
+Vehicules entreprise,Scope 1,Transport,litres diesel,12500,2.51,2024
+Chauffage gaz naturel,Scope 1,Energie,kWh PCS,185000,0.205,2024
+Climatisation (fuites),Scope 1,Energie,kg R410A,8,2088,2024
+Electricite bureaux,Scope 2,Energie,kWh,320000,0.052,2024
+Electricite entrepot,Scope 2,Energie,kWh,145000,0.052,2024
+Achats matieres premieres,Scope 3,Achats,kg,45000,1.8,2024
+Fret routier amont,Scope 3,Transport,tkm,280000,0.082,2024
+Deplacements pro (avion),Scope 3,Deplacements,km passager,95000,0.23,2024
+Deplacements pro (train),Scope 3,Deplacements,km passager,42000,0.006,2024
+Trajets domicile-travail,Scope 3,Deplacements,km,310000,0.193,2024
+Dechets (enfouis),Scope 3,Dechets,tonnes,18,460,2024
+Dechets (recycles),Scope 3,Dechets,tonnes,12,21,2024
+Vehicules entreprise,Scope 1,Transport,litres diesel,13200,2.51,2023
+Chauffage gaz naturel,Scope 1,Energie,kWh PCS,192000,0.205,2023
+Climatisation (fuites),Scope 1,Energie,kg R410A,10,2088,2023
+Electricite bureaux,Scope 2,Energie,kWh,335000,0.052,2023
+Electricite entrepot,Scope 2,Energie,kWh,150000,0.052,2023
+Achats matieres premieres,Scope 3,Achats,kg,48000,1.8,2023
+Fret routier amont,Scope 3,Transport,tkm,295000,0.082,2023
+Deplacements pro (avion),Scope 3,Deplacements,km passager,110000,0.23,2023
+Deplacements pro (train),Scope 3,Deplacements,km passager,38000,0.006,2023
+Trajets domicile-travail,Scope 3,Deplacements,km,315000,0.193,2023
+Dechets (enfouis),Scope 3,Dechets,tonnes,22,460,2023
+Dechets (recycles),Scope 3,Dechets,tonnes,10,21,2023
