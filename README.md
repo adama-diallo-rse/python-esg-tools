@@ -1,12 +1,12 @@
 # Python ESG Tools
 
-> Collection de scripts Python pour l'analyse, le traitement et l'automatisation de données ESG — de la manipulation de CSV à l'appel d'APIs et la génération de rapports.
+> Collection de scripts Python pour l'analyse, le traitement et l'automatisation de données ESG - de la manipulation de CSV à l'appel d'APIs et la génération de rapports.
 
 ## 🎯 Objectif
 
 Construire une boîte à outils Python réutilisable pour les tâches courantes en data ESG : nettoyage de données, calculs d'émissions, appels API, et génération de rapports automatisés.
 
-**Ce repo documente aussi ma progression en Python** — chaque script correspond à une compétence acquise et appliquée à un cas d'usage RSE concret.
+**Ce repo documente aussi ma progression en Python** - chaque script correspond à une compétence acquise et appliquée à un cas d'usage RSE concret.
 
 ## 📁 Structure prévue
 
