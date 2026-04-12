@@ -50,7 +50,7 @@ python-esg-tools/
 
 ## 👤 Auteur
 
-**Adama Diallo** — M2 RSE & Développement Durable, UPEC
+**Adama Diallo** - M2 RSE & Développement Durable, UPEC
 
 ---
 
