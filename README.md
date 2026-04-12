@@ -46,7 +46,7 @@ python-esg-tools/
 
 ## 🚧 Statut
 
-`🔲 En cours de développement` — Scripts ajoutés au fil de la progression
+`🔲 En cours de développement` - Scripts ajoutés au fil de la progression
 
 ## 👤 Auteur
 
